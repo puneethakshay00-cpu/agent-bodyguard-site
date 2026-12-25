@@ -2,7 +2,11 @@
 
 **You build AI fast. We secure it.**
 
-The public page for Agent Bodyguard, which checks every action an AI agent takes so it can only do
-what its user asked for. The product's own code is private.
+[See the page](https://puneethakshay00-cpu.github.io/agent-bodyguard-site/)
 
-For early access, message [Puneeth Kompally on LinkedIn](https://www.linkedin.com/in/puneethkompally).
+[![The most powerful workforce ever built obeys strangers.](preview.png)](https://puneethakshay00-cpu.github.io/agent-bodyguard-site/)
+
+Agent Bodyguard stands between AI agents and everything that matters: code, servers, money and customer data.
+It checks every action before it happens and stops what nobody asked for.
+
+The product's code is private. Access is by request.
