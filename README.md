@@ -8,5 +8,6 @@
 
 Agent Bodyguard stands between AI agents and everything that matters: code, servers, money and customer data.
 It checks every action before it happens and stops what nobody asked for.
+Next, it looks inside the AI models themselves for orders hidden there.
 
 The product's code is private. Access is by request.
